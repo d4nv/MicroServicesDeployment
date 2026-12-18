@@ -8,7 +8,7 @@ This repo has no Java code, Maven or Dockerfiles, just `compose-deploy.yaml`.
 - `ghcr.io/d4nv/cicd1-catalog-service:lab8`
 - `ghcr.io/d4nv/cicd1-order-service:lab8`
 
-Both images are built and pushed by GitHub Actions (`publish-image.yml`) on the lab8 branch of each service repo.
+Both images are built and pushed by GitHub Actions (`publish-image.yml`) on the lab8-redo branch of each service repo.
 
 ## How to run
 
@@ -32,13 +32,7 @@ To stop it use `docker compose -f compose-deploy.yaml down` (not `down -v`, that
 
 ### GHCR packages
 
-Catalog package:
-
-![Catalog GHCR package](screenshots/ghcr-catalog-package.png)
-
-Order package:
-
-![Order GHCR package](screenshots/ghcr-order-package.png)
+![GHCR packages](screenshots/ghcr-packages.png)
 
 ### Both containers running
 
